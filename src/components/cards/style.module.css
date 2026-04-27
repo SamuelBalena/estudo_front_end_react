@@ -1,0 +1,26 @@
+.card_products {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    height: 450px;
+    width: 350px;
+    background-color: #eb7272;
+
+    padding: 5px;
+    margin: 25px;
+    border-radius: 25px;
+}
+
+.card_products img {
+    height: 150x;
+    width: 150px;
+    margin: 15px 0;
+    border-radius: 50%;
+}
+
+.card_products h1 {
+    font-size: 18px;
+    font-weight: bold;
+}

@@ -1,0 +1,33 @@
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 50px;
+}
+
+.ul_nav {
+    display: flex;
+    /* TIRA AS BOLINHAS DA !UL */
+    list-style: none;
+}
+
+
+/* ESPECIFICANDO OS !LI DENTRO DA TAG !UL DA BARRA DE NAVEGAÇÃO DO SITE */
+.ul_nav li {
+    padding: 0 5px;
+}
+
+.ul_nav li a {
+    color: black;
+    /* TIRA O ESTILO DO LINK */
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
